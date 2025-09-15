@@ -42,9 +42,12 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-	int counterRed = 5;
-	int counterYellow = 2;
-	int counterGreen = 3;
+	int counterRed1 = 5;
+	int counterYellow1 = 2;
+	int counterGreen1 = 3;
+	int counterRed2 = 5;
+	int counterYellow2 = 2;
+	int counterGreen2 = 3;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -88,46 +91,92 @@ int main(void)
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
   /* USER CODE BEGIN 2 */
-  HAL_GPIO_WritePin(LED_RED_GPIO_Port, LED_RED_Pin, GPIO_PIN_SET);
-  HAL_GPIO_WritePin(LED_YELLOW_GPIO_Port, LED_YELLOW_Pin, GPIO_PIN_SET);
-  HAL_GPIO_WritePin(LED_GREEN_GPIO_Port, LED_GREEN_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(LED_RED1_GPIO_Port, LED_RED1_Pin, GPIO_PIN_SET);
+  HAL_GPIO_WritePin(LED_YELLOW1_GPIO_Port, LED_YELLOW1_Pin, GPIO_PIN_SET);
+  HAL_GPIO_WritePin(LED_GREEN1_GPIO_Port, LED_GREEN1_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(LED_RED2_GPIO_Port, LED_RED2_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(LED_YELLOW2_GPIO_Port, LED_YELLOW2_Pin, GPIO_PIN_SET);
+  HAL_GPIO_WritePin(LED_GREEN2_GPIO_Port, LED_GREEN2_Pin, GPIO_PIN_SET);
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-	  if (counterGreen > 0)
+	  if (counterGreen1 > 0)
 	  {
-		  counterGreen--;
+		  counterGreen1--;
+		  counterYellow1 = 2;
 	  }
-	  if (counterGreen == 0)
+	  else if (counterGreen1 == 0)
 	  {
-		  HAL_GPIO_TogglePin(LED_GREEN_GPIO_Port, LED_GREEN_Pin );
-		  HAL_GPIO_TogglePin(LED_YELLOW_GPIO_Port, LED_YELLOW_Pin );
-		  counterGreen--;
+		  HAL_GPIO_WritePin(LED_GREEN1_GPIO_Port, LED_GREEN1_Pin, GPIO_PIN_SET);
+		  HAL_GPIO_WritePin(LED_YELLOW1_GPIO_Port, LED_YELLOW1_Pin, GPIO_PIN_RESET);
+		  counterGreen1 = -1;
+		  counterYellow1 = 2;
 	  }
-	  if (counterYellow > 0 && counterGreen == -1)
+
+	  if (counterYellow1 > 0 )
 	  {
-		  counterYellow--;
+		  counterYellow1--;
+		  counterRed1 = 5;
 	  }
-	  if (counterYellow == 0)
+	  else if (counterYellow1 == 0)
 	  {
-		  HAL_GPIO_TogglePin(LED_RED_GPIO_Port, LED_RED_Pin );
-		  HAL_GPIO_TogglePin(LED_YELLOW_GPIO_Port, LED_YELLOW_Pin );
-		  counterYellow--;
+		  HAL_GPIO_WritePin(LED_YELLOW1_GPIO_Port, LED_YELLOW1_Pin, GPIO_PIN_SET);
+		  HAL_GPIO_WritePin(LED_RED1_GPIO_Port, LED_RED1_Pin, GPIO_PIN_RESET);
+		  counterYellow1 = -1;
+		  counterRed1 = 5;
 	  }
-	  if (counterRed > 0 && counterYellow == -1)
+
+	  if (counterRed1 > 0 )
 	  {
-		  counterRed--;
+		  counterRed1--;
 	  }
-	  if (counterRed == 0)
+	  else if (counterRed1 == 0)
 	  {
-		  HAL_GPIO_TogglePin(LED_RED_GPIO_Port, LED_RED_Pin );
-		  HAL_GPIO_TogglePin(LED_GREEN_GPIO_Port, LED_GREEN_Pin );
-		  counterGreen = 3;
-		  counterYellow = 2;
-		  counterRed = 5;
+		  HAL_GPIO_WritePin(LED_GREEN1_GPIO_Port, LED_GREEN1_Pin, GPIO_PIN_RESET);
+		  HAL_GPIO_WritePin(LED_RED1_GPIO_Port, LED_RED1_Pin, GPIO_PIN_SET);
+		  counterGreen1 = 3;
+		  counterRed1 = -1;
+	  }
+
+	  if (counterRed2 > 0)
+	  {
+		  counterRed2--;
+		  counterGreen2 = 3;
+	  }
+	  else if (counterRed2 == 0)
+	  {
+		  HAL_GPIO_WritePin(LED_GREEN2_GPIO_Port, LED_GREEN2_Pin, GPIO_PIN_RESET);
+		  HAL_GPIO_WritePin(LED_RED2_GPIO_Port, LED_RED2_Pin, GPIO_PIN_SET);
+		  counterRed2 = -1;
+		  counterGreen2 = 3;
+	  }
+
+	  if (counterGreen2 > 0 )
+	  {
+		  counterGreen2--;
+		  counterYellow2 = 2;
+	  }
+	  else if (counterGreen2 == 0)
+	  {
+		  HAL_GPIO_WritePin(LED_GREEN2_GPIO_Port, LED_GREEN2_Pin, GPIO_PIN_SET);
+		  HAL_GPIO_WritePin(LED_YELLOW2_GPIO_Port, LED_YELLOW2_Pin, GPIO_PIN_RESET);
+		  counterGreen2 = -1;
+		  counterYellow2 = 2;
+	  }
+
+	  if (counterYellow2 > 0 )
+	  {
+		  counterYellow2--;
+	  }
+	  else if (counterYellow2 == 0)
+	  {
+		  HAL_GPIO_WritePin(LED_RED2_GPIO_Port, LED_RED2_Pin, GPIO_PIN_RESET);
+		  HAL_GPIO_WritePin(LED_YELLOW2_GPIO_Port, LED_YELLOW2_Pin, GPIO_PIN_SET);
+		  counterYellow2 = -1;
+		  counterRed2 = 5;
 	  }
 	  HAL_Delay(1000);
 
@@ -186,10 +235,13 @@ static void MX_GPIO_Init(void)
   __HAL_RCC_GPIOA_CLK_ENABLE();
 
   /*Configure GPIO pin Output Level */
-  HAL_GPIO_WritePin(GPIOA, LED_RED_Pin|LED_YELLOW_Pin|LED_GREEN_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(GPIOA, LED_GREEN1_Pin|LED_YELLOW1_Pin|LED_RED1_Pin|LED_GREEN2_Pin
+                          |LED_YELLOW2_Pin|LED_RED2_Pin, GPIO_PIN_RESET);
 
-  /*Configure GPIO pins : LED_RED_Pin LED_YELLOW_Pin LED_GREEN_Pin */
-  GPIO_InitStruct.Pin = LED_RED_Pin|LED_YELLOW_Pin|LED_GREEN_Pin;
+  /*Configure GPIO pins : LED_GREEN1_Pin LED_YELLOW1_Pin LED_RED1_Pin LED_GREEN2_Pin
+                           LED_YELLOW2_Pin LED_RED2_Pin */
+  GPIO_InitStruct.Pin = LED_GREEN1_Pin|LED_YELLOW1_Pin|LED_RED1_Pin|LED_GREEN2_Pin
+                          |LED_YELLOW2_Pin|LED_RED2_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
