@@ -77,11 +77,11 @@ Disassembly of section .text:
  8000148:	0800171c 	.word	0x0800171c
 
 0800014c <display7SEG>:
-/* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
 void SystemClock_Config(void);
 static void MX_GPIO_Init(void);
+/* USER CODE BEGIN PFP */
 void display7SEG(int num) {
  800014c:	b580      	push	{r7, lr}
  800014e:	b082      	sub	sp, #8
@@ -606,11 +606,11 @@ int main(void)
  80004fe:	f44f 7180 	mov.w	r1, #256	; 0x100
  8000502:	486f      	ldr	r0, [pc, #444]	; (80006c0 <main+0x210>)
  8000504:	f000 fcea 	bl	8000edc <HAL_GPIO_WritePin>
-
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
+//
 	  if (counterGreen1 > 0)
  8000508:	4b6e      	ldr	r3, [pc, #440]	; (80006c4 <main+0x214>)
  800050a:	681b      	ldr	r3, [r3, #0]
@@ -738,7 +738,7 @@ int main(void)
  80005c8:	f04f 32ff 	mov.w	r2, #4294967295
  80005cc:	601a      	str	r2, [r3, #0]
 	  }
-
+//
 	  if (counterRed2 > 0)
  80005ce:	4b40      	ldr	r3, [pc, #256]	; (80006d0 <main+0x220>)
  80005d0:	681b      	ldr	r3, [r3, #0]

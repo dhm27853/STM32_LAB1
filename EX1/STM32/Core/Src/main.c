@@ -53,6 +53,7 @@
 /* Private function prototypes -----------------------------------------------*/
 void SystemClock_Config(void);
 static void MX_GPIO_Init(void);
+/* USER CODE BEGIN PFP */
 void display7SEG(int num) {
     switch(num) {
         case 0: // a b c d e f
@@ -166,8 +167,6 @@ void display7SEG(int num) {
             break;
     }
 }
-/* USER CODE BEGIN PFP */
-
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
@@ -216,6 +215,7 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
+//
 	  if (counterGreen1 > 0)
 	  {
 		  counterGreen1--;
@@ -253,7 +253,7 @@ int main(void)
 		  counterGreen1 = 3;
 		  counterRed1 = -1;
 	  }
-
+//
 	  if (counterRed2 > 0)
 	  {
 		  counterRed2--;
