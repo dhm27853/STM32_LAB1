@@ -48,6 +48,7 @@
 	int counterRed2 = 5;
 	int counterYellow2 = 2;
 	int counterGreen2 = 3;
+	int counter = 0;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -181,7 +182,7 @@ void display7SEG(int num) {
 int main(void)
 {
   /* USER CODE BEGIN 1 */
-	int counter = 0;
+
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -228,6 +229,8 @@ int main(void)
 		  counterGreen1 = -1;
 		  counterYellow1 = 2;
 	  }
+	  if (HAL_GPIO_ReadPin(LED_GREEN1_GPIO_Port, LED_GREEN1_Pin) == 0)
+		  display7SEG(counterGreen1);
 
 	  if (counterYellow1 > 0 )
 	  {
@@ -241,6 +244,8 @@ int main(void)
 		  counterYellow1 = -1;
 		  counterRed1 = 5;
 	  }
+	  if (HAL_GPIO_ReadPin(LED_YELLOW1_GPIO_Port, LED_YELLOW1_Pin) == 0)
+		  display7SEG(counterYellow1);
 
 	  if (counterRed1 > 0 )
 	  {
@@ -253,6 +258,9 @@ int main(void)
 		  counterGreen1 = 3;
 		  counterRed1 = -1;
 	  }
+	  if (HAL_GPIO_ReadPin(LED_RED1_GPIO_Port, LED_RED1_Pin) == 0)
+		  display7SEG(counterRed1);
+
 //
 	  if (counterRed2 > 0)
 	  {
@@ -266,6 +274,7 @@ int main(void)
 		  counterRed2 = -1;
 		  counterGreen2 = 3;
 	  }
+
 
 	  if (counterGreen2 > 0 )
 	  {
@@ -291,10 +300,8 @@ int main(void)
 		  counterYellow2 = -1;
 		  counterRed2 = 5;
 	  }
-	  if( counter >= 10) counter = 0;
-	  display7SEG ( counter ++) ;
+//
 	  HAL_Delay(1000);
-
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */

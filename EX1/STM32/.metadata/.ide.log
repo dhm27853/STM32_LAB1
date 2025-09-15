@@ -1,0 +1,562 @@
+2025-09-15 23:54:52,830 [INFO] Activator:177 - 
+
+
+2025-09-15 23:54:52,831 [INFO] Activator:178 - !SESSION log4j initialized
+2025-09-15 23:55:00,424 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:00,425 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:01,385 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:01,386 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:02,386 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:02,387 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:17,346 [INFO] Activator:177 - 
+
+
+2025-09-15 23:55:17,352 [INFO] Activator:178 - !SESSION log4j initialized
+2025-09-15 23:55:21,873 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:21,875 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:22,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:22,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:23,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:23,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:24,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:24,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:25,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:25,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:26,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:26,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:27,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:27,855 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:28,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:28,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:29,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:29,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:30,834 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:30,834 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:31,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:31,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:32,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:32,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:33,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:33,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:34,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:34,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:35,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:35,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:36,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:36,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:37,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:37,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:38,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:38,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:39,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:39,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:40,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:40,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:41,855 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:41,855 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:42,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:42,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:43,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:43,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:44,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:44,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:45,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:45,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:46,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:46,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:47,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:47,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:48,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:48,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:49,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:49,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:50,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:50,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:51,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:51,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:52,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:52,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:53,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:53,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:54,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:54,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:55,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:55,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:56,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:56,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:57,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:57,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:58,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:58,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:55:59,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:55:59,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:00,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:00,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:01,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:01,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:02,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:02,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:03,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:03,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:04,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:04,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:05,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:05,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:06,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:06,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:07,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:07,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:08,837 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:08,837 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:09,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:09,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:10,860 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:10,860 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:11,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:11,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:12,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:12,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:13,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:13,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:14,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:14,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:15,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:15,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:16,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:16,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:17,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:17,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:18,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:18,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:19,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:19,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:20,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:20,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:21,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:21,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:22,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:22,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:23,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:23,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:24,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:24,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:25,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:25,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:26,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:26,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:27,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:27,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:28,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:28,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:29,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:29,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:30,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:30,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:31,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:31,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:32,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:32,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:33,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:33,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:34,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:34,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:35,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:35,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:36,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:36,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:37,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:37,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:38,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:38,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:39,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:39,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:40,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:40,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:41,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:41,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:42,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:42,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:43,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:43,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:44,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:44,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:45,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:45,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:46,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:46,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:47,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:47,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:48,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:48,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:49,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:49,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:50,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:50,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:51,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:51,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:52,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:52,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:53,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:53,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:54,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:54,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:55,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:55,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:56,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:56,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:57,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:57,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:58,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:58,867 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:56:59,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:56:59,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:00,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:00,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:01,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:01,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:02,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:02,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:03,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:03,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:04,836 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:04,836 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:05,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:05,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:06,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:06,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:07,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:07,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:08,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:08,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:09,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:09,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:10,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:10,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:11,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:11,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:12,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:12,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:13,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:13,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:14,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:14,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:15,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:15,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:16,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:16,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:17,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:17,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:18,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:18,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:19,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:19,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:20,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:20,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:21,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:21,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:22,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:22,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:23,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:23,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:24,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:24,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:25,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:25,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:26,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:26,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:27,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:27,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:28,858 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:28,858 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:29,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:29,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:30,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:30,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:31,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:31,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:32,857 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:32,857 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:33,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:33,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:34,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:34,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:35,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:35,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:36,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:36,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:37,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:37,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:38,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:38,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:39,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:39,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:40,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:40,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:41,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:41,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:42,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:42,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:43,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:43,855 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:44,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:44,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:45,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:45,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:46,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:46,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:47,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:47,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:48,837 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:48,837 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:49,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:49,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:50,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:50,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:51,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:51,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:52,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:52,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:53,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:53,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:54,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:54,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:55,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:55,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:56,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:56,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:57,865 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:57,865 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:58,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:58,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:57:59,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:57:59,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:00,861 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:00,861 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:01,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:01,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:02,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:02,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:03,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:03,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:04,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:04,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:05,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:05,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:06,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:06,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:07,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:07,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:08,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:08,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:09,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:09,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:10,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:10,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:11,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:11,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:12,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:12,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:13,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:13,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:14,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:14,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:15,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:15,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:16,836 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:16,836 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:17,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:17,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:18,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:18,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:19,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:19,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:20,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:20,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:21,837 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:21,837 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:22,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:22,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:23,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:23,855 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:24,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:24,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:25,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:25,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:26,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:26,857 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:27,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:27,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:28,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:28,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:29,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:29,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:30,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:30,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:31,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:31,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:32,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:32,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:33,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:33,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:34,867 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:34,867 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:35,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:35,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:36,865 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:36,865 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:37,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:37,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:38,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:38,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:39,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:39,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:40,861 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:40,862 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:41,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:41,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:42,857 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:42,857 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:43,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:43,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:44,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:44,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:45,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:45,856 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:46,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:46,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:47,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:47,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:48,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:48,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:49,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:49,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:50,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:50,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:51,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:51,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:52,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:52,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:53,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:53,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:54,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:54,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:55,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:55,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:56,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:56,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:57,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:57,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:58,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:58,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:58:59,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:58:59,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:00,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:00,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:01,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:01,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:02,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:02,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:03,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:03,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:04,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:04,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:05,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:05,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:06,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:06,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:07,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:07,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:08,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:08,838 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:09,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:09,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:10,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:10,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:11,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:11,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:12,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:12,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:13,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:13,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:14,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:14,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:15,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:15,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:16,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:16,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:17,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:17,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:18,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:18,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:19,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:19,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:20,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:20,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:21,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:21,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:22,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:22,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:23,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:23,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:24,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:24,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:25,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:25,841 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:26,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:26,853 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:27,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:27,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:28,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:28,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:29,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:29,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:30,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:30,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:31,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:31,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:32,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:32,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:33,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:33,854 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:34,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:34,846 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:35,836 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:35,836 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:36,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:36,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:37,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:37,845 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:38,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:38,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:39,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:39,840 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:40,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:40,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:41,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:41,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:42,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:42,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:43,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:43,848 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:44,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:44,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:45,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:45,844 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:46,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:46,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:47,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:47,847 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:48,842 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:48,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:49,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:49,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:50,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:50,839 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:51,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:51,849 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:52,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:52,843 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:53,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:53,850 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
+2025-09-15 23:59:54,851 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2025-09-15 23:59:54,852 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 
