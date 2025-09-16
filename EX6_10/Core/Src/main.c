@@ -76,6 +76,10 @@ void clearAllClock(){
 	HAL_GPIO_WritePin(led_ports[10], led_pins[10], SET);
 	HAL_GPIO_WritePin(led_ports[11], led_pins[11], SET);
 }
+
+void setNumberOnClock(int num){
+	HAL_GPIO_WritePin(led_ports[num], led_pins[num], RESET);
+}
 /* USER CODE END 0 */
 
 /**
