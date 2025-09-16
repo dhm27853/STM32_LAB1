@@ -36,6 +36,9 @@ GPIO_TypeDef* led_ports[12] = {
 		GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA
 };
 //int counter = 0;
+int sec = 34;
+int min = 12;
+int hour = 5;
 /* USER CODE END PTD */
 
 /* Private define ------------------------------------------------------------*/
@@ -84,6 +87,18 @@ void setNumberOnClock(int num){
 void clearNumberOnClock(int num){
 	HAL_GPIO_WritePin(led_ports[num], led_pins[num], SET);
 }
+
+void displayClock(int sec, int min, int hour) {
+    clearAllClock();   // Turn off all LEDs first
+
+    int hourIndex   = hour % 12;
+    int minuteIndex = (min / 5) % 12;
+    int secondIndex = (sec / 5) % 12;
+
+    setNumberOnClock(hourIndex);    // Hour LED
+    setNumberOnClock(minuteIndex);  // Minute LED
+    setNumberOnClock(secondIndex);  // Second LED
+}
 /* USER CODE END 0 */
 
 /**
@@ -125,8 +140,12 @@ int main(void)
 //	  HAL_GPIO_WritePin(led_ports[counter], led_pins[counter], GPIO_PIN_SET);
 //	  if (counter == 12) counter = 0;
 //	  else counter++;
-	  clearAllClock();
+	  displayClock(sec, min, hour);
 	  HAL_Delay(1000);
+	  sec++;
+	  if (sec == 60) { sec = 0; min++; }
+	  if (min == 60) { min = 0; hour++; }
+	  if (hour == 12) hour = 0;  // keep in 12-hour format
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
