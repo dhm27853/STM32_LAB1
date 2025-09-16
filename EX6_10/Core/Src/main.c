@@ -27,7 +27,15 @@
 
 /* Private typedef -----------------------------------------------------------*/
 /* USER CODE BEGIN PTD */
+uint16_t led_pins[12] = {
+		GPIO_PIN_4, GPIO_PIN_5, GPIO_PIN_6, GPIO_PIN_7, GPIO_PIN_8, GPIO_PIN_9,
+		GPIO_PIN_10, GPIO_PIN_11, GPIO_PIN_12, GPIO_PIN_13, GPIO_PIN_14, GPIO_PIN_15
+};
 
+GPIO_TypeDef* led_ports[12] = {
+		GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA
+};
+//int counter = 0;
 /* USER CODE END PTD */
 
 /* Private define ------------------------------------------------------------*/
@@ -54,7 +62,20 @@ static void MX_GPIO_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-
+void clearAllClock(){
+	HAL_GPIO_WritePin(led_ports[0], led_pins[0], SET);
+	HAL_GPIO_WritePin(led_ports[1], led_pins[1], SET);
+	HAL_GPIO_WritePin(led_ports[2], led_pins[2], SET);
+	HAL_GPIO_WritePin(led_ports[3], led_pins[3], SET);
+	HAL_GPIO_WritePin(led_ports[4], led_pins[4], SET);
+	HAL_GPIO_WritePin(led_ports[5], led_pins[5], SET);
+	HAL_GPIO_WritePin(led_ports[6], led_pins[6], SET);
+	HAL_GPIO_WritePin(led_ports[7], led_pins[7], SET);
+	HAL_GPIO_WritePin(led_ports[8], led_pins[8], SET);
+	HAL_GPIO_WritePin(led_ports[9], led_pins[9], SET);
+	HAL_GPIO_WritePin(led_ports[10], led_pins[10], SET);
+	HAL_GPIO_WritePin(led_ports[11], led_pins[11], SET);
+}
 /* USER CODE END 0 */
 
 /**
@@ -64,15 +85,7 @@ static void MX_GPIO_Init(void);
 int main(void)
 {
   /* USER CODE BEGIN 1 */
-	uint16_t led_pins[12] = {
-			GPIO_PIN_4, GPIO_PIN_5, GPIO_PIN_6, GPIO_PIN_7, GPIO_PIN_8, GPIO_PIN_9,
-			GPIO_PIN_10, GPIO_PIN_11, GPIO_PIN_12, GPIO_PIN_13, GPIO_PIN_14, GPIO_PIN_15
-	};
 
-	GPIO_TypeDef* led_ports[12] = {
-			GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA, GPIOA
-	};
-	int counter = 0;
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -101,9 +114,10 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-	  HAL_GPIO_WritePin(led_ports[counter], led_pins[counter], GPIO_PIN_SET);
-	  if (counter == 12) counter = 0;
-	  else counter++;
+//	  HAL_GPIO_WritePin(led_ports[counter], led_pins[counter], GPIO_PIN_SET);
+//	  if (counter == 12) counter = 0;
+//	  else counter++;
+	  clearAllClock();
 	  HAL_Delay(1000);
     /* USER CODE END WHILE */
 
